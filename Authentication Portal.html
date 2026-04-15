@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Login | AVRMitra</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Sora:wght@400;700;800&amp;family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@400;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .glass-panel {
+            background: rgba(23, 31, 51, 0.6);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+        }
+
+        .tech-grid {
+            background-image: linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+    </style>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-low": "#131b2e",
+                        "primary-fixed-dim": "#b4c5ff",
+                        "on-tertiary-container": "#c0faff",
+                        "on-secondary-fixed-variant": "#5a00c6",
+                        "inverse-primary": "#0053db",
+                        "on-error-container": "#ffdad6",
+                        "tertiary-fixed": "#74f5ff",
+                        "primary": "#b4c5ff",
+                        "on-tertiary-fixed": "#002022",
+                        "outline-variant": "#434655",
+                        "outline": "#8d90a0",
+                        "on-primary-container": "#eeefff",
+                        "on-secondary-fixed": "#25005a",
+                        "on-secondary-container": "#c9aeff",
+                        "error-container": "#93000a",
+                        "primary-container": "#2563eb",
+                        "surface-container-lowest": "#060e20",
+                        "secondary-fixed": "#eaddff",
+                        "on-background": "#dae2fd",
+                        "surface-bright": "#31394d",
+                        "tertiary-fixed-dim": "#00dbe7",
+                        "surface-container": "#171f33",
+                        "on-tertiary": "#00363a",
+                        "on-primary-fixed-variant": "#003ea8",
+                        "surface": "#0b1326",
+                        "surface-dim": "#0b1326",
+                        "secondary-fixed-dim": "#d2bbff",
+                        "inverse-surface": "#dae2fd",
+                        "error": "#ffb4ab",
+                        "on-error": "#690005",
+                        "surface-container-highest": "#2d3449",
+                        "on-tertiary-fixed-variant": "#004f54",
+                        "secondary-container": "#6001d1",
+                        "primary-fixed": "#dbe1ff",
+                        "on-primary": "#002a78",
+                        "on-surface-variant": "#c3c6d7",
+                        "surface-variant": "#2d3449",
+                        "secondary": "#d2bbff",
+                        "background": "#0b1326",
+                        "tertiary-container": "#007980",
+                        "surface-container-high": "#222a3d",
+                        "on-secondary": "#3f008e",
+                        "on-surface": "#dae2fd",
+                        "surface-tint": "#b4c5ff",
+                        "tertiary": "#00dbe7",
+                        "on-primary-fixed": "#00174b",
+                        "inverse-on-surface": "#283044"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Sora", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                        "label": ["Inter", "sans-serif"]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+
+<body
+    class="bg-background text-on-surface font-body selection:bg-primary/30 selection:text-primary min-h-screen flex items-center justify-center tech-grid p-4 md:p-0">
+    <!-- Auth Container -->
+    <main
+        class="w-full max-w-6xl grid grid-cols-1 md:grid-cols-2 bg-surface-container-lowest rounded-full overflow-hidden shadow-2xl shadow-primary-container/10 border border-outline-variant/10">
+        <!-- Left Column: Branding & Visuals (Hidden on Mobile) -->
+        <section
+            class="hidden md:flex flex-col justify-between p-12 bg-gradient-to-br from-surface-container-low to-background relative overflow-hidden">
+            <!-- Background Glows -->
+            <div class="absolute -top-24 -left-24 w-96 h-96 bg-primary-container/20 rounded-full blur-[100px]"></div>
+            <div class="absolute -bottom-24 -right-24 w-96 h-96 bg-secondary-container/20 rounded-full blur-[100px]">
+            </div>
+            <header>
+                <a class="font-headline font-extrabold text-2xl tracking-tighter text-white" href="index.html">AVRMitra</a>
+            </header>
+            <div class="relative z-10">
+                <h2 class="font-headline font-extrabold text-5xl leading-tight mb-6 tracking-tight text-white">
+                    Access <br /> <span
+                        class="bg-clip-text text-transparent bg-gradient-to-r from-primary-container to-secondary-container">the
+                        Apex.</span>
+                </h2>
+                <p class="text-on-surface-variant text-lg max-w-sm leading-relaxed">
+                    Deploy synthetic intelligence with precision. Authenticate your credentials to manage
+                    high-performance neural clusters.
+                </p>
+            </div>
+            <footer class="flex items-center gap-4">
+                <div class="h-[1px] flex-grow bg-outline-variant/20"></div>
+                <span class="text-xs font-label uppercase tracking-widest text-outline">The Synthetic Apex v2.4</span>
+            </footer>
+            <!-- Abstract Visual -->
+            <div class="absolute center opacity-30 pointer-events-none">
+                <img class="w-full h-full object-cover"
+                    data-alt="Futuristic glowing neural network topology on dark background with blue and purple neon energy pulses and sharp digital lines"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwgRFvuZr85TGWQxRCXAKW0NPLUc_yqYaShZ9Kf8FHwS7BMehKCshHSx8Ki6VlK5S-vWarYUvc7oZ_EsStFaz_ALGk9PdCU6rvnskg3Fj4Ybj8pfFMs-6K-ryLeQEXUM_DOdG0uDyyRv3vFSZYZDZnypYiaykaHBnQ9D2UIHEuxHCSiDz5E3AnYrCUxxKL-P-7w50vGsgA16rJhtw9eE2-L-7jnfN79Wi6BGr7xUPjgpp1T1veeQnOfIEkl24HzpOcQo9YBEIWbCY" />
+            </div>
+        </section>
+        <!-- Right Column: Login Form -->
+        <section class="flex flex-col justify-center p-8 md:p-16 glass-panel relative">
+            <div class="max-w-md w-full mx-auto space-y-8">
+                <div class="space-y-2">
+                    <h3 class="font-headline font-bold text-2xl text-on-surface">Welcome Back</h3>
+                    <p class="text-on-surface-variant font-label text-sm">Please enter your details to synchronize with
+                        the core.</p>
+                </div>
+                <!-- Social Logins -->
+                <div class="grid grid-cols-2 gap-4">
+                    <button
+                        class="flex items-center justify-center gap-2 py-3 px-4 bg-surface-container-high rounded-xl border border-outline-variant/15 hover:bg-surface-bright transition-all duration-300 group active:scale-95">
+                        <img alt="Google" class="w-5 h-5 grayscale group-hover:grayscale-0 transition-all"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOJIZnLxWWOlAM5SNJ0AYnuenIwuZgQOuhZKK2VznCDW8jNnO-IAFx8ein0dSXw02z5PJkl_Pe0uv_x8cNXIvdIr-v4XwQ4Zq_sAcPnjm3TTZAzgQAxt0bGOeuSnK-9P7XaA3CQGpZH6uPGSwNdMo6e0s2biALX0s6P0-DQx3vl_oIIt99xB8XNTEEUh_YsA-HgbjE5xwaDwY04TDkMGgPR1vl4PDUgwxQh9wnDSn0Q5srzSXMobSO8BcxUqK8NKTyUTbjYZxU1jE" />
+                        <span class="text-sm font-medium">Google</span>
+                    </button>
+                    <button
+                        class="flex items-center justify-center gap-2 py-3 px-4 bg-surface-container-high rounded-xl border border-outline-variant/15 hover:bg-surface-bright transition-all duration-300 group active:scale-95">
+                        <span class="material-symbols-outlined text-xl text-on-surface">code</span>
+                        <span class="text-sm font-medium">GitHub</span>
+                    </button>
+                </div>
+                <div class="relative flex items-center py-2">
+                    <div class="flex-grow border-t border-outline-variant/20"></div>
+                    <span class="flex-shrink mx-4 text-xs font-label uppercase tracking-widest text-outline">Or use
+                        email</span>
+                    <div class="flex-grow border-t border-outline-variant/20"></div>
+                </div>
+                <!-- Form Fields -->
+                <form class="space-y-5">
+                    <div class="space-y-2">
+                        <label class="block text-xs font-bold uppercase tracking-widest text-outline ml-1">Work
+                            Email</label>
+                        <div class="relative group">
+                            <input
+                                class="w-full bg-surface-container-lowest border-0 ring-1 ring-outline-variant/20 focus:ring-2 focus:ring-primary-container rounded-xl py-4 px-5 text-on-surface placeholder:text-outline/40 transition-all outline-none"
+                                placeholder="apex@avrmitra.io" type="email" />
+                            <span
+                                class="material-symbols-outlined absolute right-4 top-4 text-outline/40 group-focus-within:text-primary-container transition-colors">alternate_email</span>
+                        </div>
+                    </div>
+                    <div class="space-y-2">
+                        <div class="flex justify-between items-center px-1">
+                            <label class="block text-xs font-bold uppercase tracking-widest text-outline">Access
+                                Key</label>
+                            <a class="text-xs font-medium text-primary hover:text-primary-fixed-dim transition-colors"
+                                href="Contact Us.html">Forgot Key?</a>
+                        </div>
+                        <div class="relative group">
+                            <input
+                                class="w-full bg-surface-container-lowest border-0 ring-1 ring-outline-variant/20 focus:ring-2 focus:ring-primary-container rounded-xl py-4 px-5 text-on-surface placeholder:text-outline/40 transition-all outline-none"
+                                placeholder="••••••••••••" type="password" />
+                            <span
+                                class="material-symbols-outlined absolute right-4 top-4 text-outline/40 group-focus-within:text-primary-container transition-colors">lock</span>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-3 px-1">
+                        <input
+                            class="w-5 h-5 rounded border-outline-variant/30 bg-surface-container-lowest text-primary-container focus:ring-primary-container"
+                            id="remember" type="checkbox" />
+                        <label class="text-sm text-on-surface-variant cursor-pointer" for="remember">Keep session active
+                            for 30 days</label>
+                    </div>
+                    <button
+                        class="w-full bg-gradient-to-r from-primary-container to-secondary-container py-4 rounded-xl font-headline font-bold text-white shadow-lg shadow-primary-container/20 hover:shadow-primary-container/40 active:scale-[0.98] transition-all duration-300"
+                        type="submit">
+                        Initiate Access
+                    </button>
+                </form>
+                <div class="text-center pt-4">
+                    <p class="text-on-surface-variant text-sm">
+                        New to the Apex?
+                        <a class="text-primary font-bold hover:underline underline-offset-4 ml-1" href="index.html">Create
+                            Account</a>
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Global Footer -->
+    <footer
+        class="fixed bottom-0 w-full flex flex-col md:flex-row justify-between items-center px-12 py-10 w-full pointer-events-none">
+        <div class="font-['Inter'] text-xs uppercase tracking-widest text-[#c3c6d7] pointer-events-auto">© 2024
+            AVRMitra. Built for the Synthetic Apex.</div>
+        <div class="flex gap-8 pointer-events-auto mt-4 md:mt-0">
+            <a class="font-['Inter'] text-xs uppercase tracking-widest text-[#c3c6d7] hover:text-[#00dbe7] transition-colors"
+                href="About AVRMitra.html">Privacy Policy</a>
+            <a class="font-['Inter'] text-xs uppercase tracking-widest text-[#c3c6d7] hover:text-[#00dbe7] transition-colors"
+                href="Contact Us.html">Terms of Service</a>
+            <a class="font-['Inter'] text-xs uppercase tracking-widest text-[#c3c6d7] hover:text-[#00dbe7] transition-colors"
+                href="Software Hub.html">API Docs</a>
+            <a class="font-['Inter'] text-xs uppercase tracking-widest text-[#c3c6d7] hover:text-[#00dbe7] transition-colors"
+                href="index.html">GitHub</a>
+        </div>
+    </footer>
+</body>
+
+</html>

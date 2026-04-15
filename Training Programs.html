@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Training Programs | AVRMitra</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;900&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-highest": "#2d3449",
+                        "on-primary-fixed-variant": "#003ea8",
+                        "on-error": "#690005",
+                        "on-tertiary-container": "#c0faff",
+                        "tertiary": "#00dbe7",
+                        "surface": "#0b1326",
+                        "surface-container-high": "#222a3d",
+                        "on-secondary-container": "#c9aeff",
+                        "on-tertiary": "#00363a",
+                        "on-surface": "#dae2fd",
+                        "on-secondary": "#3f008e",
+                        "on-tertiary-fixed-variant": "#004f54",
+                        "surface-bright": "#31394d",
+                        "primary-fixed": "#dbe1ff",
+                        "tertiary-fixed": "#74f5ff",
+                        "inverse-primary": "#0053db",
+                        "outline-variant": "#434655",
+                        "on-secondary-fixed-variant": "#5a00c6",
+                        "on-primary-container": "#eeefff",
+                        "tertiary-fixed-dim": "#00dbe7",
+                        "surface-container": "#171f33",
+                        "primary-fixed-dim": "#b4c5ff",
+                        "surface-variant": "#2d3449",
+                        "on-background": "#dae2fd",
+                        "secondary-fixed": "#eaddff",
+                        "primary": "#b4c5ff",
+                        "secondary-container": "#6001d1",
+                        "tertiary-container": "#007980",
+                        "on-secondary-fixed": "#25005a",
+                        "secondary": "#d2bbff",
+                        "on-error-container": "#ffdad6",
+                        "on-tertiary-fixed": "#002022",
+                        "error-container": "#93000a",
+                        "secondary-fixed-dim": "#d2bbff",
+                        "on-primary-fixed": "#00174b",
+                        "inverse-surface": "#dae2fd",
+                        "on-surface-variant": "#c3c6d7",
+                        "surface-container-low": "#131b2e",
+                        "outline": "#8d90a0",
+                        "surface-dim": "#0b1326",
+                        "on-primary": "#002a78",
+                        "inverse-on-surface": "#283044",
+                        "background": "#0b1326",
+                        "error": "#ffb4ab",
+                        "surface-tint": "#b4c5ff",
+                        "primary-container": "#2563eb",
+                        "surface-container-lowest": "#060e20"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Space Grotesk"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            background-color: #0b1326;
+            color: #dae2fd;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .font-headline {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .glass-panel {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+
+        .neon-pulse {
+            box-shadow: 0 0 15px -3px rgba(37, 99, 235, 0.4);
+        }
+    </style>
+</head>
+
+<body class="bg-surface selection:bg-primary-container selection:text-on-primary-container">
+    <!-- TopNavBar -->
+    <nav
+        class="fixed top-0 w-full z-50 bg-[#0b1326]/80 backdrop-blur-xl border-b border-white/10 shadow-[0_8px_30px_rgb(0,0,0,0.12)]">
+        <div class="flex justify-between items-center px-8 py-4 w-full max-w-screen-2xl mx-auto">
+            <a class="text-2xl font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent font-headline tracking-tight"
+                href="index.html">
+                AVRMitra
+            </a>
+            <div class="hidden md:flex items-center space-x-8">
+                <a class="text-slate-400 hover:text-white transition-colors font-body text-sm" href="Products Catalog.html">Products</a>
+                <a class="text-blue-500 border-b-2 border-blue-500 pb-1 font-body text-sm" href="Training Programs.html">Training</a>
+                <a class="text-slate-400 hover:text-white transition-colors font-body text-sm" href="Internship & Experience.html">Internships</a>
+                <a class="text-slate-400 hover:text-white transition-colors font-body text-sm" href="About AVRMitra.html">About</a>
+                <a class="text-slate-400 hover:text-white transition-colors font-body text-sm" href="Contact Us.html">Contact</a>
+            </div>
+            <div class="flex items-center space-x-6">
+                <div class="text-on-surface-variant hover:text-white transition-all cursor-pointer">
+                    <span class="material-symbols-outlined" data-icon="account_circle">account_circle</span>
+                </div>
+                <a
+                    class="bg-gradient-to-r from-primary-container to-secondary-container text-white px-6 py-2 rounded-xl font-headline font-bold text-sm hover:scale-105 transition-all duration-300"
+                    href="Authentication Portal.html">
+                    Get Started
+                </a>
+            </div>
+        </div>
+    </nav>
+    <main class="pt-32 pb-20 px-6 max-w-7xl mx-auto">
+        <!-- Hero Section -->
+        <header class="mb-24 text-center">
+            <div
+                class="inline-block px-4 py-1.5 mb-6 rounded-full bg-surface-container-high border border-outline-variant/20">
+                <span class="text-tertiary font-label text-xs tracking-widest uppercase">The Synthetic Apex
+                    Learning</span>
+            </div>
+            <h1 class="text-6xl md:text-8xl font-headline font-black text-white mb-8 tracking-tighter leading-none">
+                MASTER THE <br />
+                <span
+                    class="bg-gradient-to-r from-primary-container via-tertiary to-secondary-container bg-clip-text text-transparent">CODE
+                    ARCHIVE</span>
+            </h1>
+            <p class="max-w-2xl mx-auto text-on-surface-variant text-lg leading-relaxed font-body">
+                Precision-engineered curriculum designed for the next generation of engineers. From ML systems to
+                High-Frequency databases, accelerate your evolution into the void.
+            </p>
+        </header>
+        <!-- Programs Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+            <!-- Full-stack Mastery: Featured Large Card -->
+            <div class="lg:col-span-8 group">
+                <div
+                    class="h-full bg-surface-container-low rounded-xl overflow-hidden flex flex-col md:flex-row relative">
+                    <div class="w-full md:w-1/2 h-64 md:h-auto relative">
+                        <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                            data-alt="Modern high-tech workspace with multiple screens displaying complex code in a dark room with neon blue ambient lighting"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-kJOMRVKF9ZnSIo5QHTYFfZSK6jzhYh2TbtUdq7JGDxUcvr0wAm79RI8dhk-cuwm-PqS_cjJAkzooHKsL0tbLfKtU1Ro1l2AgD4WojScg0xYWY_VSsYGW_1a7SBqTl3q3xya8F89m3pryc7_zWfFTnJVstJcVAfcCQlGxkblP1o6gj2uJAgWBpRQy2CsFAFNxHOxKlJzt9evMZpOX_fJ5cxflN4zRxL-CsHqNiwtkCaW6tkBS8KOuhHNXuJhVpOi9zuCx1vSjrHg" />
+                        <div
+                            class="absolute inset-0 bg-gradient-to-r from-surface-container-low via-transparent to-transparent hidden md:block">
+                        </div>
+                    </div>
+                    <div class="p-10 flex flex-col justify-between flex-1">
+                        <div>
+                            <div class="flex items-center gap-3 mb-6">
+                                <span
+                                    class="bg-primary-container/20 text-primary-fixed text-[10px] font-black px-2 py-1 rounded tracking-tighter uppercase">Level
+                                    04</span>
+                                <span class="text-on-surface-variant text-xs font-body">24 Weeks Intensive</span>
+                            </div>
+                            <h2 class="text-4xl font-headline font-bold text-white mb-4">Full-stack Mastery</h2>
+                            <p class="text-on-surface-variant mb-8 text-sm leading-relaxed">Complete architectural
+                                ownership. From low-latency backend protocols to reactive spatial UIs.</p>
+                            <div class="space-y-4 mb-8">
+                                <div class="flex items-start gap-3">
+                                    <span class="material-symbols-outlined text-primary text-sm"
+                                        data-icon="terminal">terminal</span>
+                                    <span class="text-on-surface text-sm font-body">Next.js 14 &amp; Distributed Node.js
+                                        Systems</span>
+                                </div>
+                                <div class="flex items-start gap-3">
+                                    <span class="material-symbols-outlined text-primary text-sm"
+                                        data-icon="database">database</span>
+                                    <span class="text-on-surface text-sm font-body">Event-Driven Architecture &amp;
+                                        Redis Mesh</span>
+                                </div>
+                            </div>
+                        </div>
+                        <a
+                            class="w-full bg-white text-surface py-4 rounded-xl font-headline font-black hover:bg-primary-container hover:text-white transition-all duration-300 group/btn text-center"
+                            href="Authentication Portal.html">
+                            ENROLL NOW
+                            <span
+                                class="material-symbols-outlined align-middle ml-2 group-hover/btn:translate-x-1 transition-transform"
+                                data-icon="arrow_forward">arrow_forward</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <!-- Side Bento Column -->
+            <div class="lg:col-span-4 flex flex-col gap-6">
+                <!-- Training Progress Pulse Widget -->
+                <div class="bg-surface-container-highest p-8 rounded-xl border border-outline-variant/10">
+                    <div class="flex justify-between items-end mb-4">
+                        <span class="text-xs font-headline font-bold text-tertiary">SYSTEM CAPACITY</span>
+                        <span class="text-2xl font-headline font-black text-white">88%</span>
+                    </div>
+                    <div class="h-2 w-full bg-surface-container rounded-full overflow-hidden mb-6">
+                        <div class="h-full bg-tertiary shadow-[0_0_10px_#00dbe7] w-[88%]"></div>
+                    </div>
+                    <p class="text-[10px] text-on-surface-variant leading-tight">Batch 04 filling rapidly. Secure your
+                        slot in the synthetic apex today.</p>
+                </div>
+                <!-- Small Info Card -->
+                <div class="bg-surface-container-low p-8 rounded-xl flex-1 flex flex-col justify-center">
+                    <span class="material-symbols-outlined text-secondary text-4xl mb-4"
+                        data-icon="verified_user">verified_user</span>
+                    <h3 class="text-xl font-headline font-bold text-white mb-2">Global Certification</h3>
+                    <p class="text-sm text-on-surface-variant font-body">Industry-recognized credentials verified on the
+                        Ethereum blockchain.</p>
+                </div>
+            </div>
+            <!-- ML Systems Card -->
+            <div class="lg:col-span-6 group">
+                <div class="bg-surface-container-low p-10 rounded-xl h-full flex flex-col">
+                    <div class="mb-8 overflow-hidden rounded-lg h-48">
+                        <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                            data-alt="Abstract visualization of a neural network with glowing connections and particles in deep purple and cyan tones"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUdprDA5NekiEfX2VJP1Y6heo1j2k87On6_n1xJ7DhWB2k1DJB9K9NPxVndg4ec0rwU6iVwieljbFYT-VpI0s7Uee-95qGLeO8KzP20_oMOghNyTL1dQYR_sjFrlZ1M2nFwKPxt-YQhwsot8u2K-UdHsB68YGHcF0dQYw9j-pIWrylyh4YEJT5jstH6C7oAGHL6wygLBV2YOjGalI306dXALMOzpglMKeSpxdP1hW5B2FOpGMNEkNiyMSLs7s-yKx998Z0vUbA0SE" />
+                    </div>
+                    <div class="flex-1">
+                        <div class="flex justify-between items-center mb-4">
+                            <h2 class="text-3xl font-headline font-bold text-white">ML Systems</h2>
+                            <span class="text-on-surface-variant text-xs font-body">16 Weeks</span>
+                        </div>
+                        <p class="text-on-surface-variant mb-8 text-sm">Beyond basic models. Learn to deploy, scale, and
+                            monitor massive intelligence pipelines in production.</p>
+                        <div class="grid grid-cols-2 gap-4 mb-8">
+                            <div class="p-4 bg-surface-container rounded-lg border border-outline-variant/5">
+                                <p class="text-[10px] text-primary mb-1 uppercase font-bold">Focus</p>
+                                <p class="text-xs text-white">LLM Ops</p>
+                            </div>
+                            <div class="p-4 bg-surface-container rounded-lg border border-outline-variant/5">
+                                <p class="text-[10px] text-primary mb-1 uppercase font-bold">Tooling</p>
+                                <p class="text-xs text-white">PyTorch 2.0</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a
+                        class="bg-gradient-to-r from-primary-container to-secondary-container text-white py-4 rounded-xl font-headline font-black hover:opacity-90 transition-all text-center"
+                        href="Authentication Portal.html">
+                        ENROLL NOW
+                    </a>
+                </div>
+            </div>
+            <!-- Advanced DB Card -->
+            <div class="lg:col-span-6 group">
+                <div class="bg-surface-container-low p-10 rounded-xl h-full flex flex-col">
+                    <div class="mb-8 overflow-hidden rounded-lg h-48">
+                        <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                            data-alt="Close up of high speed server racks with blue and green blinking LED lights in a cold data center"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAsiwLotxx4cYKJUSxc7eubkXvu2zmteFpNEyXGSQT6z9MdbLXwoH7OkmK_RnllbAUhIUq27fke2YfW4_JPxpernTBgNdug8rXlDrwy9Prz8yMtcFbx9fI052BUnzLLiNFGMIcJEIenWaxerGXaci0KbG_XdcdoZR5xKznHTiDfOCB-Yyu2SNpz5Ut0osofVO4b1gX_kOcN7nzM67IfSWBvJybKKyDmM_i_JEPm26j7MrhNWYUHyIiro34ndplq3LGH1ITDMb8AY74" />
+                    </div>
+                    <div class="flex-1">
+                        <div class="flex justify-between items-center mb-4">
+                            <h2 class="text-3xl font-headline font-bold text-white">Advanced DB</h2>
+                            <span class="text-on-surface-variant text-xs font-body">12 Weeks</span>
+                        </div>
+                        <p class="text-on-surface-variant mb-8 text-sm">Master the foundation. Distributed consensus,
+                            vector indexing, and real-time streaming at petabyte scale.</p>
+                        <ul class="space-y-3 mb-8">
+                            <li class="flex items-center gap-2 text-xs text-on-surface">
+                                <span class="w-1 h-1 bg-tertiary rounded-full"></span>
+                                ACID vs BASE in Global Clusters
+                            </li>
+                            <li class="flex items-center gap-2 text-xs text-on-surface">
+                                <span class="w-1 h-1 bg-tertiary rounded-full"></span>
+                                Vector Search Architectures
+                            </li>
+                        </ul>
+                    </div>
+                    <a
+                        class="bg-surface-container-highest border border-primary-container/30 text-white py-4 rounded-xl font-headline font-black hover:bg-primary-container/20 transition-all text-center"
+                        href="Authentication Portal.html">
+                        ENROLL NOW
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+    <!-- Footer -->
+    <footer class="bg-[#0b1326] w-full py-12 px-8 border-t border-white/5 mt-20">
+        <div class="flex flex-col md:flex-row justify-between items-center gap-4 max-w-7xl mx-auto">
+            <div class="font-headline font-bold text-white text-xl">
+                AVRMitra
+            </div>
+            <div class="flex gap-8">
+                <a class="text-slate-600 hover:text-blue-400 transition-colors font-body text-xs" href="About AVRMitra.html">Privacy
+                    Protocol</a>
+                <a class="text-slate-600 hover:text-blue-400 transition-colors font-body text-xs" href="Nest Settings.html">Security
+                    Shell</a>
+                <a class="text-slate-600 hover:text-blue-400 transition-colors font-body text-xs" href="Software Hub.html">System
+                    Status</a>
+            </div>
+            <p class="font-body text-xs text-slate-500">
+                © 2024 AVRMitra Synthetic Apex. All Rights Reserved.
+            </p>
+        </div>
+    </footer>
+</body>
+
+</html>

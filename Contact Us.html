@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Sora:wght@400;700;800&amp;family=Inter:wght@300;400;600&amp;family=Space+Grotesk:wght@500;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-low": "#131b2e",
+                        "primary-fixed-dim": "#b4c5ff",
+                        "on-tertiary-container": "#c0faff",
+                        "on-secondary-fixed-variant": "#5a00c6",
+                        "inverse-primary": "#0053db",
+                        "on-error-container": "#ffdad6",
+                        "tertiary-fixed": "#74f5ff",
+                        "primary": "#b4c5ff",
+                        "on-tertiary-fixed": "#002022",
+                        "outline-variant": "#434655",
+                        "outline": "#8d90a0",
+                        "on-primary-container": "#eeefff",
+                        "on-secondary-fixed": "#25005a",
+                        "on-secondary-container": "#c9aeff",
+                        "error-container": "#93000a",
+                        "primary-container": "#2563eb",
+                        "surface-container-lowest": "#060e20",
+                        "secondary-fixed": "#eaddff",
+                        "on-background": "#dae2fd",
+                        "surface-bright": "#31394d",
+                        "tertiary-fixed-dim": "#00dbe7",
+                        "surface-container": "#171f33",
+                        "on-tertiary": "#00363a",
+                        "on-primary-fixed-variant": "#003ea8",
+                        "surface": "#0b1326",
+                        "surface-dim": "#0b1326",
+                        "secondary-fixed-dim": "#d2bbff",
+                        "inverse-surface": "#dae2fd",
+                        "error": "#ffb4ab",
+                        "on-error": "#690005",
+                        "surface-container-highest": "#2d3449",
+                        "on-tertiary-fixed-variant": "#004f54",
+                        "secondary-container": "#6001d1",
+                        "primary-fixed": "#dbe1ff",
+                        "on-primary": "#002a78",
+                        "on-surface-variant": "#c3c6d7",
+                        "surface-variant": "#2d3449",
+                        "secondary": "#d2bbff",
+                        "background": "#0b1326",
+                        "tertiary-container": "#007980",
+                        "surface-container-high": "#222a3d",
+                        "on-secondary": "#3f008e",
+                        "on-surface": "#dae2fd",
+                        "surface-tint": "#b4c5ff",
+                        "tertiary": "#00dbe7",
+                        "on-primary-fixed": "#00174b",
+                        "inverse-on-surface": "#283044"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Sora", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                        "label": ["Inter", "sans-serif"]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .neon-pulse:focus {
+            box-shadow: 0 0 15px -3px rgba(37, 99, 235, 0.5);
+        }
+
+        .glass-panel {
+            background: rgba(23, 31, 51, 0.6);
+            backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+
+<body class="bg-background text-on-background font-body selection:bg-primary/30">
+    <!-- TopNavBar -->
+    <nav class="fixed top-0 w-full z-50 bg-[#0b1326]/60 backdrop-blur-xl shadow-2xl shadow-blue-900/20">
+        <div class="flex justify-between items-center px-8 h-20 max-w-screen-2xl mx-auto">
+            <a class="text-2xl font-black text-white tracking-tighter font-['Sora']" href="index.html">AVRMitra</a>
+            <div class="hidden md:flex items-center space-x-8 font-['Sora'] font-bold tracking-tight">
+                <a class="text-[#c3c6d7] hover:text-white transition-colors cursor-pointer active:scale-95"
+                    href="About AVRMitra.html">Story</a>
+                <a class="text-[#c3c6d7] hover:text-white transition-colors cursor-pointer active:scale-95"
+                    href="index.html">Team</a>
+                <a class="text-[#2563eb] border-b-2 border-[#2563eb] pb-1 cursor-pointer active:scale-95"
+                    href="Contact Us.html">Contact</a>
+                <a class="text-[#c3c6d7] hover:text-white transition-colors cursor-pointer active:scale-95"
+                    href="Nest Settings.html">Support</a>
+            </div>
+            <div class="flex items-center space-x-4">
+                <a
+                    class="text-on-surface-variant font-bold px-4 py-2 hover:bg-white/5 transition-all duration-300 rounded-xl cursor-pointer active:scale-95"
+                    href="Authentication Portal.html">Login</a>
+                <a
+                    class="bg-gradient-to-r from-[#2563eb] to-[#7c3aed] text-white font-bold px-6 py-2 rounded-xl shadow-lg shadow-blue-600/20 cursor-pointer active:scale-95"
+                    href="Authentication Portal.html">Join
+                    Now</a>
+            </div>
+        </div>
+    </nav>
+    <main class="pt-32 pb-20 px-6 max-w-7xl mx-auto">
+        <!-- Hero Section -->
+        <section class="mb-24">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-end">
+                <div class="lg:col-span-8">
+                    <h1
+                        class="font-headline text-[3.5rem] font-extrabold leading-[1.1] tracking-tighter text-white mb-6">
+                        Get in Touch
+                    </h1>
+                    <p class="text-on-surface-variant text-lg max-w-2xl leading-relaxed">
+                        Initialize a direct uplink with our engineering core. Whether it's a technical protocol query or
+                        a strategic partnership, our gateway is open.
+                    </p>
+                </div>
+                <div class="lg:col-span-4 flex justify-end">
+                    <div class="h-32 w-1 bg-surface-container-highest relative overflow-hidden rounded-full">
+                        <div
+                            class="absolute top-0 w-full h-1/2 bg-tertiary shadow-[0_0_15px_rgba(0,219,231,0.8)] animate-pulse">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Content Matrix -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+            <!-- Contact Form Canvas -->
+            <section
+                class="bg-surface-container-low p-8 md:p-12 rounded-[2rem] border border-white/5 shadow-2xl relative overflow-hidden">
+                <div class="absolute -top-24 -right-24 w-64 h-64 bg-primary-container/10 rounded-full blur-[100px]">
+                </div>
+                <form class="space-y-8 relative z-10">
+                    <div class="space-y-2">
+                        <label
+                            class="block text-xs uppercase tracking-widest text-on-surface-variant font-semibold px-1">Source
+                            Name</label>
+                        <input
+                            class="w-full bg-surface-container-lowest border-none rounded-xl p-4 text-on-surface placeholder:text-outline/40 neon-pulse focus:ring-1 focus:ring-primary-container transition-all"
+                            placeholder="Enter identification" type="text" />
+                    </div>
+                    <div class="space-y-2">
+                        <label
+                            class="block text-xs uppercase tracking-widest text-on-surface-variant font-semibold px-1">Email
+                            Protocol</label>
+                        <input
+                            class="w-full bg-surface-container-lowest border-none rounded-xl p-4 text-on-surface placeholder:text-outline/40 neon-pulse focus:ring-1 focus:ring-primary-container transition-all"
+                            placeholder="uplink@domain.com" type="email" />
+                    </div>
+                    <div class="space-y-2">
+                        <label
+                            class="block text-xs uppercase tracking-widest text-on-surface-variant font-semibold px-1">Message
+                            Payload</label>
+                        <textarea
+                            class="w-full bg-surface-container-lowest border-none rounded-xl p-4 text-on-surface placeholder:text-outline/40 neon-pulse focus:ring-1 focus:ring-primary-container transition-all resize-none"
+                            placeholder="Describe the objective..." rows="5"></textarea>
+                    </div>
+                    <button
+                        class="w-full py-4 bg-gradient-to-r from-[#2563eb] to-[#7c3aed] text-white font-headline font-bold rounded-xl text-lg hover:shadow-[0_0_30px_-5px_rgba(37,99,235,0.4)] transition-all active:scale-[0.98]">
+                        Transmit Data
+                    </button>
+                </form>
+            </section>
+            <!-- Global Hubs & Social Protocols -->
+            <div class="space-y-16">
+                <!-- Global Hubs -->
+                <section>
+                    <h2 class="font-headline text-2xl font-bold text-white mb-8 flex items-center gap-3">
+                        <span class="material-symbols-outlined text-tertiary">language</span>
+                        Global Hubs
+                    </h2>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <!-- Virtual Command -->
+                        <div
+                            class="bg-surface-container p-6 rounded-2xl border border-white/5 hover:bg-surface-container-high transition-colors">
+                            <span class="text-tertiary text-xs font-bold tracking-widest uppercase mb-4 block">Virtual
+                                Core</span>
+                            <h3 class="text-white font-bold text-lg mb-1">Decentralized Mesh</h3>
+                            <p class="text-on-surface-variant text-sm">Active worldwide across encrypted nodes.</p>
+                        </div>
+                        <!-- Physical Hub -->
+                        <div
+                            class="bg-surface-container p-6 rounded-2xl border border-white/5 hover:bg-surface-container-high transition-colors">
+                            <span class="text-primary text-xs font-bold tracking-widest uppercase mb-4 block">Physical
+                                Node</span>
+                            <h3 class="text-white font-bold text-lg mb-1">Neo Tokyo Hub</h3>
+                            <p class="text-on-surface-variant text-sm">Shibuya District, Level 4-B.</p>
+                        </div>
+                    </div>
+                    <!-- Map Preview -->
+                    <div class="mt-8 rounded-2xl overflow-hidden h-48 relative grayscale contrast-125 opacity-70 group">
+                        <img alt="Stylized dark minimalist map of Tokyo city center with neon blue location markers"
+                            class="w-full h-full object-cover" data-location="Tokyo"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7z6Xsb5kA1GTBbGea6OfrZdzPUMk1VxxqYZ9RrZytq-RFH2zryPEroyONxQseW-HTpNgzOhyr2nM7c7ihdYoKCIQZ61zZQgfg1zDF-rlb_K7aUrny3evPcOvC1qOIB4ErMzJdjCFulxKKrhYn8RuvQRDnzz2NK7wj5s_OAsS_0nHGMRLmTj89SLkKWmhsScQF5ieWJeGPkdIWqFeHdZB6FN2ZqsB0z02RNcjKksCl5ga6yM0HkTaYAbmb5KLmFgnz9BiwdQhuEqw" />
+                        <div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent">
+                        </div>
+                        <div class="absolute bottom-4 left-4 flex items-center gap-2">
+                            <div class="w-2 h-2 rounded-full bg-tertiary animate-ping"></div>
+                            <span class="text-xs font-bold text-white uppercase tracking-widest">Node 01 Active</span>
+                        </div>
+                    </div>
+                </section>
+                <!-- Social Protocols -->
+                <section>
+                    <h2 class="font-headline text-2xl font-bold text-white mb-8 flex items-center gap-3">
+                        <span class="material-symbols-outlined text-tertiary">hub</span>
+                        Social Protocols
+                    </h2>
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+                        <a class="flex flex-col items-center p-4 rounded-xl bg-surface-container-low border border-white/5 hover:border-primary/50 transition-all group"
+                            href="Software Hub.html">
+                            <span
+                                class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors mb-2">terminal</span>
+                            <span
+                                class="text-xs font-bold uppercase tracking-tighter text-on-surface-variant">GitHub</span>
+                        </a>
+                        <a class="flex flex-col items-center p-4 rounded-xl bg-surface-container-low border border-white/5 hover:border-primary/50 transition-all group"
+                            href="index.html">
+                            <span
+                                class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors mb-2">alternate_email</span>
+                            <span
+                                class="text-xs font-bold uppercase tracking-tighter text-on-surface-variant">Twitter</span>
+                        </a>
+                        <a class="flex flex-col items-center p-4 rounded-xl bg-surface-container-low border border-white/5 hover:border-primary/50 transition-all group"
+                            href="Training Programs.html">
+                            <span
+                                class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors mb-2">forum</span>
+                            <span
+                                class="text-xs font-bold uppercase tracking-tighter text-on-surface-variant">Discord</span>
+                        </a>
+                        <a class="flex flex-col items-center p-4 rounded-xl bg-surface-container-low border border-white/5 hover:border-primary/50 transition-all group"
+                            href="About AVRMitra.html">
+                            <span
+                                class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors mb-2">work</span>
+                            <span
+                                class="text-xs font-bold uppercase tracking-tighter text-on-surface-variant">LinkedIn</span>
+                        </a>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+    <!-- SideNavBar (Suppressed for transactional/focused feel as per rules, but included if top-level) -->
+    <aside
+        class="hidden lg:flex fixed left-0 top-0 h-screen w-20 flex-col items-center py-8 space-y-8 bg-surface-container-lowest border-r border-white/5 z-40">
+        <div
+            class="w-10 h-10 rounded-xl bg-gradient-to-br from-[#2563eb] to-[#7c3aed] flex items-center justify-center font-bold text-white">
+            A</div>
+        <div class="flex-1 flex flex-col items-center space-y-6 justify-center">
+            <span class="material-symbols-outlined text-[#c3c6d7] hover:text-white cursor-pointer transition-colors"
+                data-icon="info">info</span>
+            <span
+                class="material-symbols-outlined text-white bg-gradient-to-r from-[#2563eb] to-[#7c3aed] p-2 rounded-lg cursor-pointer"
+                data-icon="mail">mail</span>
+            <span class="material-symbols-outlined text-[#c3c6d7] hover:text-white cursor-pointer transition-colors"
+                data-icon="login">login</span>
+            <span class="material-symbols-outlined text-[#c3c6d7] hover:text-white cursor-pointer transition-colors"
+                data-icon="gavel">gavel</span>
+        </div>
+    </aside>
+    <!-- Footer -->
+    <footer class="bg-[#0b1326] border-t border-white/5">
+        <div class="flex flex-col md:flex-row justify-between items-center px-12 py-10 w-full max-w-screen-2xl mx-auto">
+            <p class="font-['Inter'] text-xs uppercase tracking-widest text-[#c3c6d7] mb-6 md:mb-0">
+                © 2024 AVRMitra. Built for the Synthetic Apex.
+            </p>
+            <div class="flex space-x-8">
+                <a class="font-['Inter'] text-xs uppercase tracking-widest text-[#c3c6d7] hover:text-[#00dbe7] transition-colors fade-in duration-500"
+                    href="About AVRMitra.html">Privacy Policy</a>
+                <a class="font-['Inter'] text-xs uppercase tracking-widest text-[#c3c6d7] hover:text-[#00dbe7] transition-colors fade-in duration-500"
+                    href="index.html">Terms of Service</a>
+                <a class="font-['Inter'] text-xs uppercase tracking-widest text-[#c3c6d7] hover:text-[#00dbe7] transition-colors fade-in duration-500"
+                    href="Software Hub.html">API Docs</a>
+                <a class="font-['Inter'] text-xs uppercase tracking-widest text-[#c3c6d7] hover:text-[#00dbe7] transition-colors fade-in duration-500"
+                    href="Authentication Portal.html">GitHub</a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
